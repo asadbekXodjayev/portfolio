@@ -8,6 +8,13 @@
     <priority>1.0</priority>
   </url>
   
+  <url>
+    <loc>https://xodjayev.uz/cv</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- About section (if using hash routing) -->
   <url>
     <loc>https://xodjayev.uz/#about</loc>

@@ -18,6 +18,7 @@ const Works = lazy(() => import('./pages/Works'));
 const Skills = lazy(() => import('./pages/Skills'));
 const About = lazy(() => import('./pages/About'));
 const Contacts = lazy(() => import('./pages/Contacts'));
+const CV = lazy(() => import('./pages/CV'));
 const Contributions = lazy(() => import('./pages/Contributions'));
 const Ascii = lazy(() => import('./pages/Ascii'));
 const BlogPage = lazy(() => import('./pages/BlogPage'));
@@ -42,6 +43,7 @@ const App = () => (
             <Route path="/works" element={<Works />} />
             <Route path="/about" element={<About />} />
             <Route path="/contributions" element={<Contributions />} />
+            <Route path="/cv" element={<CV />} />
             <Route path="/skills" element={<Skills />} />
             <Route path="/blog" element={<BlogPage />} />
             <Route path="/blog/:id" element={<BlogPage />} />

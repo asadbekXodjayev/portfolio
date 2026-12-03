@@ -123,6 +123,7 @@ const links = [
   { to: '/blog', label: 'Writing' },
   { to: '/skills', label: 'Skills' },
   { to: '/about', label: 'About' },
+  { to: '/cv', label: 'CV' },
   { to: '/contacts', label: 'Contact' },
 ];
 
